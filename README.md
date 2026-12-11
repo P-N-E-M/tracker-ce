@@ -4,8 +4,9 @@ Unofficial firmware for the **Polyend Tracker+**, built on
 [Polyend's Tracker Community Edition (CE)](https://github.com/polyend/tracker-ce). It adds a
 few workflow features to CE and leaves everything else as CE has it.
 
-**Download: [PNEMv2 for the Tracker+](https://github.com/P-N-E-M/tracker-ce/releases/latest)**
-(`TrackerPlus_PNEMv2_1.0.0.ptf`). See [Install](#install), and read the
+**Download: [PNEMv3 for the Tracker+](https://github.com/P-N-E-M/tracker-ce/releases/latest)**
+(`TrackerPlus_PNEMv3_1.0.0.ptf`), and an experimental build for the Tracker Mini
+(`TrackerMini_PNEMv3_1.0.0.ptf`). See [Install](#install), and read the
 [Disclaimer](#disclaimer) first.
 
 PNEM CE is one musician's Tracker: features I find handy, built for my own use and released
@@ -29,7 +30,7 @@ as-is. Take whatever inspires you.
 - **Respect the hardware.** The features shouldn't push the CPU or memory to their limits. If
   a feature costs too much, I look for a lighter solution or don't build it.
 - **Tracker+ first.** I develop and test on a Tracker+. I can't test on the Original Tracker
-  or the Tracker Mini.
+  or the Tracker Mini; the Mini gets an experimental build.
 - **Built for my own use.** These are features I miss in my own music. That doesn't mean
   everyone will find them useful. Suggestions are welcome, but I only build the ones I'd use
   myself.
@@ -79,8 +80,11 @@ as-is. Take whatever inspires you.
 - **Build kit**: done, tested on a Tracker+.
 - More of the same kind will follow.
 
-Only the Tracker+ is tested. The Original Tracker and Tracker Mini builds compile, but the
-features are not checked on them, and releases are for the Tracker+ only.
+Only the Tracker+ is tested. Releases also have an **experimental build for the Tracker
+Mini**: the Mini runs the same code on the same kind of hardware, and the automated tests pass
+on its build too, but it hasn't been tried on a real Mini. Its controls differ (no jog wheel,
+Fn keys), so some features work a little differently there; see the release notes, and please
+report what you find. The Original Tracker is not supported.
 
 ## Features
 
@@ -379,16 +383,18 @@ one go.
 
 1. **Back up your SD card's `Projects` folder.** CE saves patterns in a newer format that
    older firmware can't read.
-2. **Download** `TrackerPlus_PNEMv2_1.0.0.ptf` from the
+2. **Download** `TrackerPlus_PNEMv3_1.0.0.ptf` (Tracker+) or the experimental
+   `TrackerMini_PNEMv3_1.0.0.ptf` (Tracker Mini) from the
    [latest release](https://github.com/P-N-E-M/tracker-ce/releases/latest) and copy it to the
    `/Firmware/` folder on the SD card.
 3. **Flash it** as in
    [Flashing on Hardware & Emergency Recovery](#4-flashing-on-hardware--emergency-recovery)
-   below. Config then shows the version as `1.0.0 PNEMv2`.
+   below. Config then shows the version as `1.0.0 PNEMv3`.
 
-Releases are named `PNEMv1`, `PNEMv2` and so on: Config shows `1.0.0 PNEMv2`, where `1.0.0`
+Releases are named `PNEMv1`, `PNEMv2` and so on: Config shows `1.0.0 PNEMv3`, where `1.0.0`
 is the CE version it is built on. Each release has a git tag of the same name, and is built
-from it with `make plus EDITION_NAME=PNEMv2`. A build of your own (`make plus`, as in
+from it with `make plus EDITION_NAME=PNEMv3` (and `make mini EDITION_NAME=PNEMv3` for the
+Mini). A build of your own (`make plus`, as in
 [Building Firmware](#building-firmware) below) shows `1.0.0 PNEM`.
 
 ## Development
