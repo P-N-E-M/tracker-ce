@@ -4,7 +4,7 @@ Unofficial firmware for the **Polyend Tracker+**, built on
 [Polyend's Tracker Community Edition (CE)](https://github.com/polyend/tracker-ce). It adds a
 few workflow features to CE and leaves everything else as CE has it.
 
-**Download: [PNEMv3 for the Tracker+](https://github.com/P-N-E-M/tracker-ce/releases/latest)**
+**Download: [PNEMv3 for the Tracker+](https://github.com/P-N-E-M/pnem-tracker-ce/releases/latest)**
 (`TrackerPlus_PNEMv3_1.0.0.ptf`), and an experimental build for the Tracker Mini
 (`TrackerMini_PNEMv3_1.0.0.ptf`). See [Install](#install), and read the
 [Disclaimer](#disclaimer) first.
@@ -385,7 +385,7 @@ one go.
    older firmware can't read.
 2. **Download** `TrackerPlus_PNEMv3_1.0.0.ptf` (Tracker+) or the experimental
    `TrackerMini_PNEMv3_1.0.0.ptf` (Tracker Mini) from the
-   [latest release](https://github.com/P-N-E-M/tracker-ce/releases/latest) and copy it to the
+   [latest release](https://github.com/P-N-E-M/pnem-tracker-ce/releases/latest) and copy it to the
    `/Firmware/` folder on the SD card.
 3. **Flash it** as in
    [Flashing on Hardware & Emergency Recovery](#4-flashing-on-hardware--emergency-recovery)
